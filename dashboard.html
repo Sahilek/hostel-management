@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Management - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Hostel Management System</h1>
+            <ul class="nav-menu">
+                <li><span id="userNameDisplay"></span></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="feedback.html">Submit Feedback</a></li>
+                <li><a href="my-feedbacks.html">My Feedbacks</a></li>
+                <li><a href="#" onclick="logout(); return false;" class="logout-btn">Logout</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="dashboard-container">
+            <div class="welcome-section">
+                <h2>Welcome to Hostel Management System</h2>
+                <p>Here you can submit feedback about various hostel-related issues and check responses from the management.</p>
+            </div>
+
+            <div class="dashboard-cards">
+                <div class="card">
+                    <h3>📝 Submit Feedback</h3>
+                    <p>Share your feedback, issues, or suggestions about hostel management.</p>
+                    <a href="feedback.html" class="btn btn-primary">Go to Feedback</a>
+                </div>
+                <div class="card">
+                    <h3>📋 View Your Feedbacks</h3>
+                    <p>Check all your submitted feedbacks and responses from management.</p>
+                    <a href="my-feedbacks.html" class="btn btn-primary">View Feedbacks</a>
+                </div>
+                <div class="card">
+                    <h3>ℹ️ Information</h3>
+                    <p>Hostel rules, contact information, and other important details.</p>
+                    <a href="#" class="btn btn-secondary" onclick="toggleInfo(); return false;">View Info</a>
+                </div>
+            </div>
+
+            <div id="infoSection" class="info-section" style="display: none;">
+                <h2>Hostel Information</h2>
+                
+                <div class="info-box">
+                    <h3>Contact Information</h3>
+                    <p><strong>Hostel Manager Name:</strong> Sahil Ekshinge</p>
+                    <p><strong>Contact Number:</strong> 9885623457</p>
+                </div>
+
+                <div class="info-box">
+                    <h3>Hostel Rules</h3>
+                    <ul>
+                        <li><strong>Cleanliness:</strong> All students are required to maintain cleanliness in their rooms and common areas. Regular cleaning schedules will be provided.</li>
+                        <li><strong>Water Supply Time:</strong> Water will be available from 6:00 AM to 8:00 AM daily. Students should plan their morning routine accordingly.</li>
+                        <li><strong>Gate Closing Time:</strong> The hostel gate will be closed at 10:00 PM. Students must return before this time. Special permissions can be requested from the management.</li>
+                        <li><strong>Quiet Hours:</strong> Quiet hours are from 10:00 PM to 7:00 AM. Please keep noise levels low during these hours.</li>
+                        <li><strong>Visitor Policy:</strong> Visitors are allowed only in common areas during specified hours (2:00 PM to 6:00 PM).</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

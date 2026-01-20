@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hostel Management - My Feedbacks</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">Hostel Management System</h1>
+            <ul class="nav-menu">
+                <li><span id="userNameDisplay"></span></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="feedback.html">Submit Feedback</a></li>
+                <li><a href="my-feedbacks.html" class="active">My Feedbacks</a></li>
+                <li><a href="#" onclick="logout(); return false;" class="logout-btn">Logout</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container">
+        <div class="feedbacks-container">
+            <h2>Your Feedbacks</h2>
+            <p class="subtitle">View all your submitted feedbacks and responses</p>
+
+            <div class="filter-section">
+                <label for="filterType">Filter by Type:</label>
+                <select id="filterType">
+                    <option value="">All Types</option>
+                    <option value="Maintenance">Maintenance Issue</option>
+                    <option value="Cleanliness">Cleanliness & Hygiene</option>
+                    <option value="Food">Food Quality</option>
+                    <option value="Water">Water Supply</option>
+                    <option value="Electricity">Electricity Issue</option>
+                    <option value="Safety">Safety & Security</option>
+                    <option value="Staff">Staff Behavior</option>
+                    <option value="Facilities">Facilities & Amenities</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="filterStatus">Filter by Status:</label>
+                <select id="filterStatus">
+                    <option value="">All Status</option>
+                    <option value="Pending">Pending</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Resolved">Resolved</option>
+                </select>
+            </div>
+
+            <div id="feedbacksList" class="feedbacks-list">
+                <!-- Feedbacks will be loaded here -->
+            </div>
+
+            <div id="noFeedbacks" class="no-data">
+                <p>No feedbacks submitted yet. <a href="feedback.html">Submit your first feedback</a></p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal for viewing feedback details -->
+    <div id="feedbackModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
